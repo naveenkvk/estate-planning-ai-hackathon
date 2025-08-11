@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Advisor Dashboard</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script src="https://cdn.plot.ly/plotly-2.32.0.min.js"></script>
+</head>
+<body>
+  <h1>Advisor Dashboard</h1>
+  <div style="opacity:.7; font-size: 14px;" id="status">Connecting…</div>
+  <div class="grid" style="margin-top:8px;">
+    <div>
+      <h2>Beneficiary Flow (Sankey)</h2>
+      <div id="sankey" style="width: 640px; height: 420px;"></div>
+      <div style="opacity:.7; font-size:12px">Note: Contingent flows are illustrative (conditional paths).</div>
+    </div>
+    <div>
+      <h2>Conflicts</h2>
+      <pre id="conflicts"></pre>
+    </div>
+  </div>
+  <script src="advisor_script.js"></script>
+</body>
+</html>
